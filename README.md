@@ -18,8 +18,8 @@ Watch the grid and listen to the letters. Tap **Position** if the square matches
 Requires Flutter 3.27 or later.
  
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone https://github.com/deVamshi/dual-n-back.git
+cd dual-n-back
 flutter pub get
 flutter run
 ```
